@@ -119,7 +119,7 @@ Unattended-Upgrade::Allowed-Origins {
 
 `Forgejo on homelab` is the `Origin` the registry's `Release` file declares,
 and the suite is the series codename. That file belongs in the `sources`
-role of `kubuntu_bootstrap_ansible`, next to the repository entry it
+role of `bobbalisa_public`, next to the repository entry it
 matches; note that it opts the fleet into unattended upgrades of **every**
 package in the registry, not just this one.
 
