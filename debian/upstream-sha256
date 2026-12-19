@@ -1,4 +1,4 @@
-# Claude Code 2.1.345, from https://downloads.claude.ai/claude-code-releases.
+# Claude Code 2.1.352, from https://downloads.claude.ai/claude-code-releases.
 # Written by ./refresh-upstream; one line per platform this package
 # installs on:
 #
@@ -9,5 +9,5 @@
 # that against the third. Anthropic's own installer truncates the same
 # way, so the compressed stream is not assumed to end where the binary
 # does.
-linux-x64 303960936 ae700e8ead0ca546017716bb07d708b13647de63e0cb9218eed14f3ec59139d6 6a14abf06806ea602b4c4d21f876d2c3cb5af0f8e1959b9e53db774283db6e5c
-linux-arm64 325969664 15c947b38f057fae24a172a02f236e5d08dab8377f2c7b152c41905f59975ac1 d93afa15236be5901ac798ba8f4ca13b173cfb00b791386c0dad0146942ef92e
+linux-x64 319918768 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa 300b913d935ff95808859086b1e9c5649cc1218ff62ec6922085f005719eb5db
+linux-arm64 343139912 c8cb45c2b0d99c8ff8c8d5c82bee3164a367da500de74635afb656278edf8588 1f3b1201fc96e87f68cb2653db49673242c8b1035b24847db9e0db0354316a2b

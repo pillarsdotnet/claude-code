@@ -1,6 +1,6 @@
-claude-code (2.1.345-1) UNRELEASED; urgency=medium
+claude-code (2.1.352-1) UNRELEASED; urgency=medium
 
-  * Install the upstream 2.1.345 release. The series version suffix is added
+  * Install the upstream 2.1.352 release. The series version suffix is added
     at build time by .forgejo/registry-upload and never committed.
 
- -- Robert August Vincent II (Bob) <pillarsdotnet@gmail.com>  Tue, 15 Dec 2026 09:17:25 +0000
+ -- Robert August Vincent II (Bob) <pillarsdotnet@gmail.com>  Sat, 19 Dec 2026 09:17:24 +0000
