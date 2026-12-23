@@ -113,11 +113,11 @@ registry without being asked:
 ```conf
 // /etc/apt/apt.conf.d/51unattended-upgrades-forgejo
 Unattended-Upgrade::Allowed-Origins {
-        "Forgejo on homelab:${distro_codename}";
+        "Forgejo on example.com:${distro_codename}";
 };
 ```
 
-`Forgejo on homelab` is the `Origin` the registry's `Release` file declares,
+`Forgejo on example.com` stands in for the `Origin` the registry's `Release` file declares,
 and the suite is the series codename. That file belongs in the `sources`
 role of `bobbalisa_public`, next to the repository entry it
 matches; note that it opts the fleet into unattended upgrades of **every**
